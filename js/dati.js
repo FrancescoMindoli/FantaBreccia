@@ -3,7 +3,7 @@
  * Per aggiornarlo: modifica l'Excel e rilancia lo script.
  */
 window.DATI = {
-  "generatoIl": "2026-09-04",
+  "generatoIl": "2026-12-27",
   "squadre": [
     {
       "id": 1,
